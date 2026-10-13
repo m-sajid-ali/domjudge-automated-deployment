@@ -25,7 +25,7 @@ Before running the script, ensure you have:
 ## Setup Instructions
 ### Clone the Repository
 ```
-git clone https://github.com/msajidaligik/domjudge-automated-deployment.git
+git clone https://github.com/m-sajid-ali/domjudge-automated-deployment.git
 cd domjudge-automated-deployment
 ```
 ### Configure Environment Variables
