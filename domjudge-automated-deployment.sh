@@ -1,4 +1,4 @@
-# /usr/bin/bash
+#!/usr/bin/bash
 
 prefix=$(basename "$(pwd)")"_"
 
